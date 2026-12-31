@@ -2005,7 +2005,7 @@ del {
     grid-template-columns: repeat(5, 1fr);
     border-top: 1px solid var(--line);
     background: var(--g);
-    padding-bottom: env(safe-area-inset-bottom);
+    padding-bottom: var(--safe-b, env(safe-area-inset-bottom, 0px));
   }
   #tabs > * {
     position: relative;
@@ -2196,7 +2196,7 @@ del {
     width: 100%;
     max-width: 100%;
     border-radius: 12px 12px 0 0;
-    padding: 22px 18px calc(22px + env(safe-area-inset-bottom));
+    padding: 22px 18px calc(22px + var(--safe-b, env(safe-area-inset-bottom, 0px)));
     max-height: 90vh;
   }
   .pick {
@@ -2670,7 +2670,7 @@ input[type='password'] {
     display: none;
   } /* all is well: say nothing */
   #tabs {
-    padding-bottom: max(4px, calc(env(safe-area-inset-bottom, 0px) - 8px));
+    padding-bottom: max(4px, calc(var(--safe-b, env(safe-area-inset-bottom, 0px)) - 8px));
   }
   .keys #tabs {
     display: none;
@@ -2683,7 +2683,7 @@ input[type='password'] {
     grid-area: tabs;
     background: var(--g1);
     border-top: 1px solid var(--line);
-    padding-bottom: env(safe-area-inset-bottom, 0px);
+    padding-bottom: var(--safe-b, env(safe-area-inset-bottom, 0px));
   }
   .writing.keys #assist {
     padding-bottom: 0;
@@ -2718,7 +2718,7 @@ input[type='password'] {
   }
   #toast,
   #selbar {
-    bottom: calc(76px + env(safe-area-inset-bottom, 0px) - var(--gap, 0px));
+    bottom: calc(76px + var(--safe-b, env(safe-area-inset-bottom, 0px)));
   }
   .keys #toast {
     bottom: calc(var(--kb, 0px) + 60px);
@@ -2728,14 +2728,14 @@ input[type='password'] {
   }
 
   dialog:not(.pick, .capture) {
-    margin: auto 0 calc(var(--kb, 0px) - var(--gap, 0px));
+    margin: auto 0 var(--kb, 0px);
     max-height: calc(var(--app-h, 100dvh) * 0.94 - env(safe-area-inset-top, 0px));
     padding: 22px 18px;
   }
   dialog:not(.pick, .capture)::after {
     content: '';
     display: block;
-    height: env(safe-area-inset-bottom, 0px);
+    height: var(--safe-b, env(safe-area-inset-bottom, 0px));
   }
   .keys dialog::after {
     display: none !important;

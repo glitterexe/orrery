@@ -233,7 +233,7 @@ const PASSAGE_KINDS = { quote: 'Quotation', note: 'Annotation', takeaway: 'Takea
 
 /* ---- the editable vocabulary. Stored as one record once you change it. ---- */
 const SCHEMA = 1; // raise only together with a MIGRATIONS step in store.js
-const APP_VERSION = '2026-12-30.5d7e28';      // written by stamp.py
+const APP_VERSION = '2026-12-31.cb6d26';      // written by stamp.py
 const DEFAULT_CONFIG = {
   id: 'config',
   t: 'meta',

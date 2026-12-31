@@ -110,7 +110,7 @@ const M = {
     for (const r of Store.mem.values()) {
       if (!types.includes(r.t) || (!words.length && ['card', 'inbox', 'passage'].includes(r.t))) continue;
       const { title, alt, body } = M.words(r);
-      let s = words.length ? (title === words.join(' ') ? 20 : 0) : (r.visited || r.updated || 0) / 1e13;
+      let s = words.length ? (title === words.join(' ') ? 20 : 0) + (r.t === 'entry' ? 0.5 : 0) : (r.visited || r.updated || 0) / 1e13;
       for (const w of words) {
         const n = title.startsWith(w) ? 9 : title.includes(w) ? 6 : alt.includes(w) ? 5 : body.includes(w) ? 1 : 0;
         s = n && s >= 0 ? s + n : -1;
