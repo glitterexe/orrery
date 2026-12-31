@@ -31,20 +31,36 @@
 </header>
 <nav id="rail" aria-label="Main"></nav>
 <main id="view"><div class="empty"><p>Opening your library…</p></div></main>
+<div id="assist"><div class="tools" role="toolbar" aria-label="Writing">
+  <button data-tool="link" aria-label="Refer to an entry">[[&thinsp;Link</button><button data-tool="list" aria-label="List">• List</button><button data-tool="quote" aria-label="Quotation">“ Quote</button><button data-tool="bold" aria-label="Bold"><b>B</b></button><button data-tool="done" class="done">Done</button>
+</div></div>
 <nav id="tabs" aria-label="Main"></nav>
-<div id="selbar" hidden><span>Make it</span><button data-act="sel" data-to="entry">Entry</button><button data-act="sel" data-to="card">Exercise</button><button data-act="sel" data-to="arg">Argument</button><button data-act="sel" data-to="journal">Journal</button></div>
-<div id="toast" role="status" hidden></div>
+<div id="selbar" hidden><button data-act="sel" data-to="entry">New entry</button><button data-act="sel" data-to="into">Add to…</button><button data-act="sel" data-to="card">Exercise</button><button data-act="sel" data-to="arg">Argument</button><button data-act="sel" data-to="journal">Journal</button></div>
+<div id="toast" role="status" popover="manual" hidden></div>
 <!-- Plain scripts, loaded in order of dependence. -->
 <script src="core.js"></script>
 <script src="store.js"></script>
 <script src="sync-github.js"></script>
 <script src="model.js"></script>
 <script src="ui.js"></script>
+<script src="dialogs.js"></script>
+<script src="editor.js"></script>
+<script src="connect.js"></script>
+<script src="capture.js"></script>
 <script src="panzoom.js"></script>
 <script src="map.js"></script>
-<script src="views-study.js"></script>
-<script src="views-work.js"></script>
+<script src="desk.js"></script>
+<script src="encyclopedia.js"></script>
+<script src="mastery.js"></script>
+<script src="recall.js"></script>
+<script src="arguments.js"></script>
+<script src="journal.js"></script>
+<script src="reading.js"></script>
+<script src="inbox.js"></script>
+<script src="files.js"></script>
+<script src="archive.js"></script>
 <script src="pwa.js"></script>
+<script src="viewport.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

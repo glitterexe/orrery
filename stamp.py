@@ -10,4 +10,6 @@ version = datetime.date.today().isoformat() + '.' + hashlib.sha256(''.join(map(s
 swap('core.js', r"^const APP_VERSION = .*$", f"const APP_VERSION = '{version}';      // written by stamp.py")
 swap('sw.js', r"^const VERSION = .*$", f"const VERSION = '{version}';")
 swap('sw.js', r"^const FILES = .*$", 'const FILES = ' + json.dumps({f: sha(f) for f in files}) + ';')
+written = (here / 'sw.js').read_text()
+assert written.count('const FILES = ') == 1 and all(f'"{f}": "{sha(f)}"' in written for f in files), 'sw.js was not written correctly'
 print(version, len(files), 'files')
