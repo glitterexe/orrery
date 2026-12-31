@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Orrery setup guide</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<style>
+body{margin:0;background:#10241f;color:#ece8d6;font:18px/1.6 Alegreya,"Iowan Old Style",Georgia,serif}
+main{max-width:680px;margin:auto;padding:40px 20px 90px}h1,h2{font-weight:400;line-height:1.15}h1{font-size:40px;margin:0 0 12px}h2{font-size:28px;margin:52px 0 8px;padding-top:18px;border-top:1px solid #ece8d62b}
+li{margin:0 0 12px;padding-left:4px}b{color:#f0d48a;font-weight:600}a{color:#f2a08d}code{font:16px ui-monospace,Menlo,monospace;background:#1e3f37;padding:2px 7px;border-radius:3px;overflow-wrap:anywhere}
+.n{background:#ebe7d9;color:#1b2521;padding:16px 20px;border-radius:3px}.n b{color:#a32c18}.s{color:#b2c0b2}
+</style>
+</head>
+<body><main>
+<h1>Setting up Orrery</h1>
+<p>You need one free GitHub account. GitHub stores files and can show them as a website. You will not write any code. Parts 1 to 3 take about twenty minutes and are easiest on a computer. Part 4 is optional.</p>
+<p class="s">GitHub sometimes renames its buttons. If one looks different, choose the closest match.</p>
+
+<h2>1. Put the app online</h2>
+<ol>
+<li>Create an account at <a href="https://github.com/signup" target="_blank" rel="noopener">github.com/signup</a>. Your username becomes part of the app’s address.</li>
+<li>Open <a href="https://github.com/new" target="_blank" rel="noopener">github.com/new</a>. Name the repository <code>orrery</code>, choose <b>Public</b>, and press <b>Create repository</b>. Public means people could see the app’s code. It never contains your notes.</li>
+<li>Unzip the app file you were given.</li>
+<li>On the new repository page, choose <b>uploading an existing file</b>. Select every file inside the unzipped folder, not the folder itself, and drop them in. Wait for all of them, then press <b>Commit changes</b>.</li>
+<li>Go to <b>Settings</b>, then <b>Pages</b>. Under “Branch”, choose <b>main</b> and <b>/ (root)</b>, then press <b>Save</b>.</li>
+<li>Wait two or three minutes. Your app is at <code>https://YOURNAME.github.io/orrery/</code></li>
+</ol>
+
+<h2>2. Install it on your iPhone</h2>
+<ol>
+<li>Open that address in <b>Safari</b>.</li>
+<li>Tap the <b>Share</b> button, then <b>Add to Home Screen</b>, then <b>Add</b>. If you see “Open as Web App”, leave it on.</li>
+<li>Open Orrery from its new icon and always use it from there.</li>
+</ol>
+<p class="n"><b>Install before you add anything.</b> The Home Screen app and the Safari page keep separate libraries. Deleting the Home Screen icon also deletes the library stored in it, so save a backup or set up sync first.</p>
+<p>On a computer, open the same address in Chrome or Edge and use the install button in the address bar. On a Mac you can also use Safari’s <b>File</b> menu, then <b>Add to Dock</b>.</p>
+
+<h2>3. Bring your library over from Claude</h2>
+<ol>
+<li>Open Orrery inside Claude. Go to <b>Archive</b> and tap <b>Full backup (JSON)</b>. Save it to Files.</li>
+<li>Open the new app from its icon. Go to <b>Archive</b>, tap <b>Choose files</b>, and pick that backup.</li>
+<li>Compare the counts at the top of Archive in both places. They should match.</li>
+<li>From then on, write only in the new app. The two copies do not talk to each other. Leave the old one alone as an extra backup.</li>
+</ol>
+
+<h2>4. Optional: sync your devices</h2>
+<p>This keeps a private copy in your own GitHub account and keeps your devices in step.</p>
+<ol>
+<li>Open <a href="https://github.com/new" target="_blank" rel="noopener">github.com/new</a> again. Name this one <code>orrery-data</code>, choose <b>Private</b>, and create it.</li>
+<li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">the new token page</a>. A token is a key that opens only what you choose.
+<ul><li>Name: <code>Orrery</code></li><li>Expiration: <b>No expiration</b>, or a date you will remember to renew</li><li>Repository access: <b>Only select repositories</b>, then <code>orrery-data</code></li><li>Permissions: add <b>Contents</b> and set it to <b>Read and write</b></li></ul></li>
+<li>Press <b>Generate token</b> and copy it. GitHub shows it only once. Keep it in your password manager. Never send it to anyone, including in a chat.</li>
+<li>In Orrery, go to <b>Archive</b>, then <b>Set up sync</b>. Enter <code>YOURNAME/orrery-data</code> and paste the token.</li>
+<li>A passphrase is optional. With one, even GitHub cannot read your notes. If you forget it, the copy on GitHub cannot be opened, so write it down.</li>
+<li>Do the same in the app on each other device, with the same token and passphrase.</li>
+</ol>
+
+<h2>5. Updating the app later</h2>
+<ol>
+<li>Open your <code>orrery</code> repository. Choose <b>Add file</b>, then <b>Upload files</b>.</li>
+<li>Drop in all the new files and press <b>Commit changes</b>. They replace the old ones.</li>
+<li>The next time you open the app it offers <b>Update</b>. Your library is stored separately and is not part of the upload.</li>
+</ol>
+<p class="n"><b>Keep the same address.</b> Your library belongs to it. If you rename the <code>orrery</code> repository or your GitHub username, save a backup first and bring it back in at the new address.</p>
+
+<h2>If something goes wrong</h2>
+<ul>
+<li><b>The address shows “404”.</b> Wait a few minutes. Then check that <code>index.html</code> is on the first page of the repository and not inside a folder.</li>
+<li><b>The app looks empty.</b> Make sure you opened it from the icon and not in Safari. Then try <b>Archive</b>, <b>Safety copies</b>, or bring in your last backup.</li>
+<li><b>Sync needs attention.</b> Open Archive, which says what is wrong. Your notes are still on the device. An expired token is fixed with <b>Replace the token</b>.</li>
+<li><b>You lose a device.</b> On GitHub, open Settings, Developer settings, and delete the token. Your library stays in your repository.</li>
+</ul>
+</main></body></html>

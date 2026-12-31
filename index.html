@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Orrery</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!-- The app may only talk to itself, GitHub (if you set up sync) and Google Fonts. Nothing else can load or receive data. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://api.github.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#10241f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Orrery">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" crossorigin href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=IM+Fell+DW+Pica:ital@0;1&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header id="bar">
+  <button class="ib" id="back" data-act="back" aria-label="Back" hidden><svg class="i" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+  <a class="brand" href="#desk"><svg viewBox="-20 -20 40 40" aria-hidden="true"><circle r="17"/><circle r="10"/><path d="M0-6L1.700-1.700 6 0 1.700 1.700 0 6-1.700 1.700-6 0-1.700-1.700Z"/><circle class="p" cx="10" r="2.600"/><circle class="p" cx="-12" cy="-12" r="2.200"/></svg><span>Orrery</span></a>
+  <span id="where"></span>
+  <a id="status" href="#archive" data-s="opening">Opening your library</a>
+  <button class="b" data-act="search"><svg class="i" viewBox="0 0 24 24"><path d="M10.500 4a6.500 6.500 0 100 13 6.500 6.500 0 000-13zM15.500 15.500L21 21"/></svg><span>Find</span></button>
+  <button class="b main cap" data-act="capture"><svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg><span>Capture</span></button>
+</header>
+<nav id="rail" aria-label="Main"></nav>
+<main id="view"><div class="empty"><p>Opening your library…</p></div></main>
+<nav id="tabs" aria-label="Main"></nav>
+<div id="selbar" hidden><span>Make it</span><button data-act="sel" data-to="entry">Entry</button><button data-act="sel" data-to="card">Exercise</button><button data-act="sel" data-to="arg">Argument</button><button data-act="sel" data-to="journal">Journal</button></div>
+<div id="toast" role="status" hidden></div>
+<!-- Plain scripts, loaded in order of dependence. -->
+<script src="core.js"></script>
+<script src="store.js"></script>
+<script src="sync-github.js"></script>
+<script src="model.js"></script>
+<script src="ui.js"></script>
+<script src="panzoom.js"></script>
+<script src="map.js"></script>
+<script src="views-study.js"></script>
+<script src="views-work.js"></script>
+<script src="pwa.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

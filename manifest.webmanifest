@@ -1,0 +1,39 @@
+{
+ "id": "./",
+ "name": "Orrery",
+ "short_name": "Orrery",
+ "description": "A personal second brain: map, encyclopedia, journal, arguments, reading and recall.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#10241f",
+ "theme_color": "#10241f",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Quick capture",
+   "url": "./#capture"
+  },
+  {
+   "name": "Review",
+   "url": "./#recall"
+  }
+ ]
+}

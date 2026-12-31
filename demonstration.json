@@ -1,0 +1,1457 @@
+{
+ "app": "orrery",
+ "schema": 1,
+ "records": [
+  {
+   "id": "demo-freud",
+   "t": "entry",
+   "v": 1,
+   "demo": true,
+   "created": 1798675260000,
+   "updated": 1798675260000,
+   "kind": "thinker",
+   "title": "Sigmund Freud",
+   "subjects": [
+    "psychology"
+   ],
+   "gist": "Founder of psychoanalysis, who traced much of mental life to unconscious conflict.",
+   "sections": [
+    {
+     "id": "explanation",
+     "label": "Explanation",
+     "stance": "established",
+     "text": "Freud (1856–1939) developed psychoanalysis in Vienna: a theory of the unconscious, a method of treatment, and an account of culture built on both."
+    },
+    {
+     "id": "the-author’s-positio",
+     "label": "The author’s position",
+     "stance": "author",
+     "text": "In “Thoughts for the Times on War and Death” (1915) Freud argues that the unconscious does not believe in its own death. In “The Ego and the Id” (1923) he treats the fear of death as derived from other fears, castration anxiety above all, and so not as a basic fear in its own right."
+    },
+    {
+     "id": "criticisms",
+     "label": "Criticisms",
+     "stance": "author",
+     "text": "[[Otto Rank]] and later [[Ernest Becker]] thought this ordering was backwards: the fears of living and dying come first, and sexuality takes on its weight because of them."
+    },
+    {
+     "id": "unanswered-questions",
+     "label": "Unanswered questions",
+     "stance": "open",
+     "text": "If the unconscious cannot represent death, what exactly is being feared in [[death anxiety]]?"
+    }
+   ],
+   "fields": [
+    {
+     "k": "Born",
+     "v": "1856, Freiberg, Moravia"
+    },
+    {
+     "k": "Died",
+     "v": "1939, London"
+    }
+   ],
+   "aliases": [
+    "Freud"
+   ],
+   "tags": [],
+   "level": 1
+  },
+  {
+   "id": "demo-jung",
+   "t": "entry",
+   "v": 1,
+   "demo": true,
+   "created": 1798675320000,
+   "updated": 1798675320000,
+   "kind": "thinker",
+   "title": "Carl Jung",
+   "subjects": [
+    "psychology"
+   ],
+   "gist": "Founder of analytical psychology, who read the psyche as moving toward wholeness.",
+   "sections": [
+    {
+     "id": "explanation",
+     "label": "Explanation",
+     "stance": "established",
+     "text": "Jung (1875–1961) was a Swiss psychiatrist and an early ally of [[Sigmund Freud]]. Their collaboration ended around 1913, and Jung went on to develop analytical psychology."
+    },
+    {
+     "id": "the-author’s-positio",
+     "label": "The author’s position",
+     "stance": "author",
+     "text": "Jung holds that the psyche has a collective layer as well as a personal one, and that the central task of a life is [[individuation]]. He regards coming to terms with death as part of the work of life’s second half."
+    },
+    {
+     "id": "criticisms",
+     "label": "Criticisms",
+     "stance": "author",
+     "text": "The collective unconscious is hard to test, and critics have long asked whether recurring symbols need such an explanation or whether shared experience and cultural contact are enough."
+    }
+   ],
+   "fields": [
+    {
+     "k": "Born",
+     "v": "1875, Kesswil, Switzerland"
+    },
+    {
+     "k": "Died",
+     "v": "1961, Küsnacht, Switzerland"
+    }
+   ],
+   "aliases": [
+    "Jung",
+    "C. G. Jung"
+   ],
+   "tags": [],
+   "level": 1
+  },
+  {
+   "id": "demo-rank",
+   "t": "entry",
+   "v": 1,
+   "demo": true,
+   "created": 1798675380000,
+   "updated": 1798675380000,
+   "kind": "thinker",
+   "title": "Otto Rank",
+   "subjects": [
+    "psychology"
+   ],
+   "gist": "One of Freud’s closest colleagues, who broke away and put will, separation and creativity at the centre.",
+   "sections": [
+    {
+     "id": "explanation",
+     "label": "Explanation",
+     "stance": "established",
+     "text": "Rank (1884–1939) worked beside [[Sigmund Freud]] in Vienna for about two decades. *The Trauma of Birth* (1924) opened a rift that became a full break, and he later worked in Paris and the United States."
+    },
+    {
+     "id": "the-author’s-positio",
+     "label": "The author’s position",
+     "stance": "author",
+     "text": "Rank describes two fears that pull against each other. The [[fear of life]] is the fear of separating and standing alone as an individual. The [[fear of death]] is the fear of losing that individuality again and being absorbed. A life swings between them."
+    },
+    {
+     "id": "my-interpretation",
+     "label": "My interpretation",
+     "stance": "mine",
+     "text": "*Sample interpretation, written for this demonstration. Replace it with yours.* Rank’s pair explains something a single fear cannot: why people run from freedom and from belonging, sometimes in the same week."
+    },
+    {
+     "id": "unanswered-questions",
+     "label": "Unanswered questions",
+     "stance": "open",
+     "text": "Is the creative act a way through both fears, or only a more elaborate hiding place?\nHow much of the later Rank survives in Becker’s retelling?"
+    }
+   ],
+   "fields": [
+    {
+     "k": "Born",
+     "v": "1884, Vienna"
+    },
+    {
+     "k": "Died",
+     "v": "1939, New York"
+    }
+   ],
+   "aliases": [
+    "Rank"
+   ],
+   "tags": [],
+   "level": 1
+  },
+  {
+   "id": "demo-fear-of-life",
+   "t": "entry",
+   "v": 1,
+   "demo": true,
+   "created": 1798675440000,
+   "updated": 1798675440000,
+   "kind": "concept",
+   "title": "Fear of life",
+   "subjects": [
+    "psychology",
+    "philosophy"
+   ],
+   "gist": "The dread of separating, choosing and standing out as a distinct self.",
+   "sections": [
+    {
+     "id": "definition",
+     "label": "Definition",
+     "stance": "established",
+     "text": "In [[Otto Rank]]’s later psychology, the anxiety that comes with becoming an individual: with separation, self-assertion and exposure."
+    },
+    {
+     "id": "the-author’s-positio",
+     "label": "The author’s position",
+     "stance": "author",
+     "text": "Rank presents it as one half of a pair. Moving forward into individuality stirs the fear of life. Falling back into union with others stirs the [[fear of death]]."
+    },
+    {
+     "id": "my-speculation",
+     "label": "My speculation",
+     "stance": "speculation",
+     "text": "*Sample speculation, written for this demonstration.* Some of what gets called laziness may be this fear in ordinary clothes: finishing the work would mean being seen as someone."
+    },
+    {
+     "id": "unanswered-questions",
+     "label": "Unanswered questions",
+     "stance": "open",
+     "text": "How would you tell fear of life apart from ordinary fear of failure?"
+    }
+   ],
+   "fields": [],
+   "aliases": [
+    "Life fear"
+   ],
+   "tags": [],
+   "level": 1
+  },
+  {
+   "id": "demo-death-anxiety",
+   "t": "entry",
+   "v": 1,
+   "demo": true,
+   "created": 1798675500000,
+   "updated": 1798675500000,
+   "kind": "concept",
+   "title": "Death anxiety",
+   "subjects": [
+    "psychology",
+    "philosophy"
+   ],
+   "gist": "Dread or unease at the prospect of one’s own ending.",
+   "sections": [
+    {
+     "id": "definition",
+     "label": "Definition",
+     "stance": "established",
+     "text": "Distress connected with awareness of mortality. Psychologists measure it with questionnaires. Existential writers use the phrase for something deeper and often unconscious."
+    },
+    {
+     "id": "explanation",
+     "label": "Explanation",
+     "stance": "established",
+     "text": "The two senses should be kept apart. A person can score low on a questionnaire and still, on [[Ernest Becker]]’s view, be organising a whole life around not noticing death."
+    },
+    {
+     "id": "criticisms",
+     "label": "Criticisms",
+     "stance": "author",
+     "text": "If death anxiety is said to be at work whether or not anyone feels it, it becomes hard to say what evidence could count against it."
+    },
+    {
+     "id": "unanswered-questions",
+     "label": "Unanswered questions",
+     "stance": "open",
+     "text": "Is the fear of death a fear of dying, of not existing, or of having been insignificant?"
+    }
+   ],
+   "fields": [],
+   "aliases": [
+    "Fear of death",
+    "Death fear"
+   ],
+   "tags": [],
+   "level": 1
+  },
+  {
+   "id": "demo-denial",
+   "t": "entry",
+   "v": 1,
+   "demo": true,
+   "created": 1798675560000,
+   "updated": 1798675560000,
+   "kind": "book",
+   "title": "The Denial of Death",
+   "subjects": [
+    "psychology",
+    "philosophy"
+   ],
+   "gist": "Becker’s argument that human culture is, at bottom, a defence against knowing that we die.",
+   "sections": [
+    {
+     "id": "explanation",
+     "label": "Explanation",
+     "stance": "established",
+     "text": "Published in 1973. It received the Pulitzer Prize for General Nonfiction in 1974, two months after its author’s death."
+    },
+    {
+     "id": "the-author’s-positio",
+     "label": "The author’s position",
+     "stance": "author",
+     "text": "[[Ernest Becker]] argues that people cannot bear full awareness of their mortality. They push it out of mind by taking part in cultural [[hero system|hero systems]] that promise lasting significance. He builds the case by rereading psychoanalysis through [[Otto Rank]] and Kierkegaard."
+    },
+    {
+     "id": "criticisms",
+     "label": "Criticisms",
+     "stance": "author",
+     "text": "Readers have objected that the book makes one motive explain nearly everything, that it leans on a psychoanalytic tradition whose claims are hard to test, and that it speaks of “man” in general while drawing on a narrow range of cultures."
+    },
+    {
+     "id": "unanswered-questions",
+     "label": "Unanswered questions",
+     "stance": "open",
+     "text": "Can someone see through their own hero system and still live by it?"
+    }
+   ],
+   "fields": [
+    {
+     "k": "First published",
+     "v": "1973"
+    },
+    {
+     "k": "Author",
+     "v": "Ernest Becker"
+    }
+   ],
+   "aliases": [],
+   "tags": [],
+   "level": 1
+  },
+  {
+   "id": "demo-becker",
+   "t": "entry",
+   "v": 1,
+   "demo": true,
+   "created": 1798675620000,
+   "updated": 1798675620000,
+   "kind": "thinker",
+   "title": "Ernest Becker",
+   "subjects": [
+    "psychology",
+    "philosophy",
+    "science"
+   ],
+   "gist": "Cultural anthropologist who placed the denial of mortality at the root of human behaviour.",
+   "sections": [
+    {
+     "id": "explanation",
+     "label": "Explanation",
+     "stance": "established",
+     "text": "Becker (1924–1974) was an American cultural anthropologist. His best-known book is [[The Denial of Death]]. *Escape from Evil* appeared after he died."
+    },
+    {
+     "id": "the-author’s-positio",
+     "label": "The author’s position",
+     "stance": "author",
+     "text": "Becker takes over [[Otto Rank]]’s two fears and makes them the frame of a general theory of culture: we are animals who know we will die, and we answer that knowledge with symbols."
+    },
+    {
+     "id": "my-interpretation",
+     "label": "My interpretation",
+     "stance": "mine",
+     "text": "*Sample interpretation, written for this demonstration.* Becker is at his strongest as a diagnostician of ambition, and less convincing when he implies that every ambition has the same diagnosis."
+    }
+   ],
+   "fields": [
+    {
+     "k": "Born",
+     "v": "1924, Springfield, Massachusetts"
+    },
+    {
+     "k": "Died",
+     "v": "1974, Burnaby, British Columbia"
+    }
+   ],
+   "aliases": [
+    "Becker"
+   ],
+   "tags": [],
+   "level": 1
+  },
+  {
+   "id": "demo-hero",
+   "t": "entry",
+   "v": 1,
+   "demo": true,
+   "created": 1798675680000,
+   "updated": 1798675680000,
+   "kind": "concept",
+   "title": "Hero system",
+   "subjects": [
+    "psychology",
+    "history"
+   ],
+   "gist": "The set of roles and values through which a culture lets its members feel they matter.",
+   "sections": [
+    {
+     "id": "definition",
+     "label": "Definition",
+     "stance": "established",
+     "text": "[[Ernest Becker]]’s term for a culture’s shared scheme of worth: the ways in which a person can earn a sense of lasting significance."
+    },
+    {
+     "id": "the-author’s-positio",
+     "label": "The author’s position",
+     "stance": "author",
+     "text": "A hero system can be religious or secular, grand or modest. It works by tying a mortal life to something that seems to outlast it."
+    },
+    {
+     "id": "unanswered-questions",
+     "label": "Unanswered questions",
+     "stance": "open",
+     "text": "What is my own hero system, and who taught it to me?"
+    }
+   ],
+   "fields": [],
+   "aliases": [
+    "Immortality project"
+   ],
+   "tags": [],
+   "level": 1
+  },
+  {
+   "id": "demo-existentialism",
+   "t": "entry",
+   "v": 1,
+   "demo": true,
+   "created": 1798675740000,
+   "updated": 1798675740000,
+   "kind": "theory",
+   "title": "Existentialism",
+   "subjects": [
+    "philosophy",
+    "literature"
+   ],
+   "gist": "A family of philosophies concerned with freedom, anxiety, choice and the individual’s responsibility for a life.",
+   "sections": [
+    {
+     "id": "definition",
+     "label": "Definition",
+     "stance": "established",
+     "text": "A loose movement usually associated with Heidegger, Sartre and Beauvoir, with Kierkegaard and Nietzsche as forerunners. Several of the people it is applied to refused the label."
+    },
+    {
+     "id": "explanation",
+     "label": "Explanation",
+     "stance": "established",
+     "text": "A recurring theme is that human beings have no ready-made purpose. They must take a stand on their own existence, and they do it in the knowledge that they will die."
+    },
+    {
+     "id": "criticisms",
+     "label": "Criticisms",
+     "stance": "author",
+     "text": "Critics have found it too individual, too gloomy, or too vague to name one position."
+    }
+   ],
+   "fields": [],
+   "aliases": [],
+   "tags": [],
+   "level": 1
+  },
+  {
+   "id": "demo-camus",
+   "t": "entry",
+   "v": 1,
+   "demo": true,
+   "created": 1798675800000,
+   "updated": 1798675800000,
+   "kind": "thinker",
+   "title": "Albert Camus",
+   "subjects": [
+    "philosophy",
+    "literature"
+   ],
+   "gist": "Novelist and essayist who asked how to live once the world declines to explain itself.",
+   "sections": [
+    {
+     "id": "explanation",
+     "label": "Explanation",
+     "stance": "established",
+     "text": "Camus (1913–1960) was a French writer born in Algeria. He received the Nobel Prize in Literature in 1957."
+    },
+    {
+     "id": "the-author’s-positio",
+     "label": "The author’s position",
+     "stance": "author",
+     "text": "[[The absurd]] arises between the human demand for meaning and a world that gives no answer. Camus recommends neither despair nor a leap of faith. He recommends lucid revolt: living fully without the consolation."
+    },
+    {
+     "id": "historical-context",
+     "label": "Historical context",
+     "stance": "established",
+     "text": "He is regularly grouped with [[existentialism]], and he regularly refused to be. He turned the label down in a 1945 interview.",
+     "cite": "Stanford Encyclopedia of Philosophy, “Albert Camus”"
+    },
+    {
+     "id": "unanswered-questions",
+     "label": "Unanswered questions",
+     "stance": "open",
+     "text": "Would [[Ernest Becker]] call lucid revolt one more hero system?"
+    }
+   ],
+   "fields": [
+    {
+     "k": "Born",
+     "v": "1913, Mondovi, Algeria"
+    },
+    {
+     "k": "Died",
+     "v": "1960, near Villeblevin, France"
+    }
+   ],
+   "aliases": [
+    "Camus"
+   ],
+   "tags": [],
+   "level": 1
+  },
+  {
+   "id": "demo-absurd",
+   "t": "entry",
+   "v": 1,
+   "demo": true,
+   "created": 1798675860000,
+   "updated": 1798675860000,
+   "kind": "concept",
+   "title": "The absurd",
+   "subjects": [
+    "philosophy"
+   ],
+   "gist": "The clash between our demand for meaning and the world’s silence.",
+   "sections": [
+    {
+     "id": "definition",
+     "label": "Definition",
+     "stance": "established",
+     "text": "In [[Albert Camus]]’s use, neither a property of the world nor of the mind, but of their meeting."
+    },
+    {
+     "id": "unanswered-questions",
+     "label": "Unanswered questions",
+     "stance": "open",
+     "text": "Does the absurd depend on expecting an answer in the first place?"
+    }
+   ],
+   "fields": [],
+   "aliases": [
+    "Absurdity"
+   ],
+   "tags": [],
+   "level": 1
+  },
+  {
+   "id": "demo-individuation",
+   "t": "entry",
+   "v": 1,
+   "demo": true,
+   "created": 1798675920000,
+   "updated": 1798675920000,
+   "kind": "concept",
+   "title": "Individuation",
+   "subjects": [
+    "psychology"
+   ],
+   "gist": "Jung’s name for becoming a whole and distinct self.",
+   "sections": [
+    {
+     "id": "definition",
+     "label": "Definition",
+     "stance": "established",
+     "text": "In [[Carl Jung]]’s psychology, the process of bringing unconscious parts of the personality into relation with consciousness."
+    },
+    {
+     "id": "my-speculation",
+     "label": "My speculation",
+     "stance": "speculation",
+     "text": "*Sample speculation, written for this demonstration.* Individuation and the [[fear of life]] may describe the same threshold, one from the far side and one from the near."
+    }
+   ],
+   "fields": [],
+   "aliases": [],
+   "tags": [],
+   "level": 1
+  },
+  {
+   "id": "demo-break",
+   "t": "entry",
+   "v": 1,
+   "demo": true,
+   "created": 1798675980000,
+   "updated": 1798675980000,
+   "kind": "event",
+   "title": "Rank’s break with Freud",
+   "subjects": [
+    "psychology",
+    "history"
+   ],
+   "gist": "The mid-1920s rupture that followed The Trauma of Birth.",
+   "sections": [
+    {
+     "id": "historical-context",
+     "label": "Historical context",
+     "stance": "established",
+     "text": "*The Trauma of Birth* (1924) treated separation from the mother as the first source of anxiety. Many in Freud’s circle saw this as displacing the Oedipus complex. Within a few years [[Otto Rank]] was outside the movement."
+    },
+    {
+     "id": "unanswered-questions",
+     "label": "Unanswered questions",
+     "stance": "open",
+     "text": "How far was the quarrel about theory, and how far about independence?"
+    }
+   ],
+   "fields": [
+    {
+     "k": "When",
+     "v": "About 1924 to 1926"
+    }
+   ],
+   "aliases": [],
+   "tags": [],
+   "level": 1
+  },
+  {
+   "id": "demo-tmt",
+   "t": "entry",
+   "v": 1,
+   "demo": true,
+   "created": 1798676040000,
+   "updated": 1798676040000,
+   "kind": "theory",
+   "title": "Terror management theory",
+   "subjects": [
+    "psychology",
+    "science"
+   ],
+   "gist": "An experimental research programme that set out to test Becker’s ideas.",
+   "sections": [
+    {
+     "id": "explanation",
+     "label": "Explanation",
+     "stance": "established",
+     "text": "Developed from the 1980s by Jeff Greenberg, Tom Pyszczynski and Sheldon Solomon. Typical studies remind people of death and then measure how strongly they defend their worldview."
+    },
+    {
+     "id": "criticisms",
+     "label": "Criticisms",
+     "stance": "author",
+     "text": "Some findings have been disputed. A large multi-laboratory replication project, Many Labs 4, did not find the expected basic effect, and the theory’s defenders have questioned how that project was carried out."
+    },
+    {
+     "id": "unanswered-questions",
+     "label": "Unanswered questions",
+     "stance": "open",
+     "text": "If the laboratory effect is weak, how much does that tell us about [[The Denial of Death]]?"
+    }
+   ],
+   "fields": [],
+   "aliases": [
+    "TMT"
+   ],
+   "tags": [],
+   "level": 1
+  },
+  {
+   "id": "demo-l-freud-rank",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798676100000,
+   "updated": 1798676100000,
+   "from": "demo-freud",
+   "to": "demo-rank",
+   "rel": "influenced"
+  },
+  {
+   "id": "demo-l-freud-jung",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798676160000,
+   "updated": 1798676160000,
+   "from": "demo-freud",
+   "to": "demo-jung",
+   "rel": "influenced"
+  },
+  {
+   "id": "demo-l-jung-freud",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798676220000,
+   "updated": 1798676220000,
+   "from": "demo-jung",
+   "to": "demo-freud",
+   "rel": "broke"
+  },
+  {
+   "id": "demo-l-rank-break",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798676280000,
+   "updated": 1798676280000,
+   "from": "demo-rank",
+   "to": "demo-break",
+   "rel": "related"
+  },
+  {
+   "id": "demo-l-break-freud",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798676340000,
+   "updated": 1798676340000,
+   "from": "demo-break",
+   "to": "demo-freud",
+   "rel": "related"
+  },
+  {
+   "id": "demo-l-rank-fear-of-life",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798676400000,
+   "updated": 1798676400000,
+   "from": "demo-rank",
+   "to": "demo-fear-of-life",
+   "rel": "developed"
+  },
+  {
+   "id": "demo-l-rank-death-anxiety",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798676460000,
+   "updated": 1798676460000,
+   "from": "demo-rank",
+   "to": "demo-death-anxiety",
+   "rel": "discusses"
+  },
+  {
+   "id": "demo-l-fear-of-life-death-anxiety",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798676520000,
+   "updated": 1798676520000,
+   "from": "demo-fear-of-life",
+   "to": "demo-death-anxiety",
+   "rel": "contrasts"
+  },
+  {
+   "id": "demo-l-rank-becker",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798676580000,
+   "updated": 1798676580000,
+   "from": "demo-rank",
+   "to": "demo-becker",
+   "rel": "influenced"
+  },
+  {
+   "id": "demo-l-becker-denial",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798676640000,
+   "updated": 1798676640000,
+   "from": "demo-becker",
+   "to": "demo-denial",
+   "rel": "wrote"
+  },
+  {
+   "id": "demo-l-denial-death-anxiety",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798676700000,
+   "updated": 1798676700000,
+   "from": "demo-denial",
+   "to": "demo-death-anxiety",
+   "rel": "discusses"
+  },
+  {
+   "id": "demo-l-denial-rank",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798676760000,
+   "updated": 1798676760000,
+   "from": "demo-denial",
+   "to": "demo-rank",
+   "rel": "discusses"
+  },
+  {
+   "id": "demo-l-denial-freud",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798676820000,
+   "updated": 1798676820000,
+   "from": "demo-denial",
+   "to": "demo-freud",
+   "rel": "criticises"
+  },
+  {
+   "id": "demo-l-becker-hero",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798676880000,
+   "updated": 1798676880000,
+   "from": "demo-becker",
+   "to": "demo-hero",
+   "rel": "developed"
+  },
+  {
+   "id": "demo-l-denial-hero",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798676940000,
+   "updated": 1798676940000,
+   "from": "demo-denial",
+   "to": "demo-hero",
+   "rel": "requires"
+  },
+  {
+   "id": "demo-l-hero-death-anxiety",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798677000000,
+   "updated": 1798677000000,
+   "from": "demo-hero",
+   "to": "demo-death-anxiety",
+   "rel": "requires"
+  },
+  {
+   "id": "demo-l-tmt-denial",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798677060000,
+   "updated": 1798677060000,
+   "from": "demo-tmt",
+   "to": "demo-denial",
+   "rel": "requires"
+  },
+  {
+   "id": "demo-l-denial-fear-of-life",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798677120000,
+   "updated": 1798677120000,
+   "from": "demo-denial",
+   "to": "demo-fear-of-life",
+   "rel": "requires"
+  },
+  {
+   "id": "demo-l-camus-absurd",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798677180000,
+   "updated": 1798677180000,
+   "from": "demo-camus",
+   "to": "demo-absurd",
+   "rel": "developed"
+  },
+  {
+   "id": "demo-l-camus-existentialism",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798677240000,
+   "updated": 1798677240000,
+   "from": "demo-camus",
+   "to": "demo-existentialism",
+   "rel": "contrasts"
+  },
+  {
+   "id": "demo-l-existentialism-death-anxiety",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798677300000,
+   "updated": 1798677300000,
+   "from": "demo-existentialism",
+   "to": "demo-death-anxiety",
+   "rel": "discusses"
+  },
+  {
+   "id": "demo-l-absurd-existentialism",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798677360000,
+   "updated": 1798677360000,
+   "from": "demo-absurd",
+   "to": "demo-existentialism",
+   "rel": "related"
+  },
+  {
+   "id": "demo-l-absurd-hero",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798677420000,
+   "updated": 1798677420000,
+   "from": "demo-absurd",
+   "to": "demo-hero",
+   "rel": "contrasts"
+  },
+  {
+   "id": "demo-l-jung-individuation",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798677480000,
+   "updated": 1798677480000,
+   "from": "demo-jung",
+   "to": "demo-individuation",
+   "rel": "developed"
+  },
+  {
+   "id": "demo-l-individuation-fear-of-life",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798677540000,
+   "updated": 1798677540000,
+   "from": "demo-individuation",
+   "to": "demo-fear-of-life",
+   "rel": "related"
+  },
+  {
+   "id": "demo-l-becker-existentialism",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798677600000,
+   "updated": 1798677600000,
+   "from": "demo-becker",
+   "to": "demo-existentialism",
+   "rel": "related"
+  },
+  {
+   "id": "demo-l-becker-jung",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798677660000,
+   "updated": 1798677660000,
+   "from": "demo-becker",
+   "to": "demo-jung",
+   "rel": "discusses"
+  },
+  {
+   "id": "demo-s-denial",
+   "t": "source",
+   "v": 1,
+   "demo": true,
+   "created": 1798677720000,
+   "updated": 1798677720000,
+   "url": "",
+   "pages": "",
+   "page": "",
+   "takeaway": "",
+   "subjects": [
+    "psychology",
+    "philosophy"
+   ],
+   "title": "The Denial of Death (Becker)",
+   "author": "Ernest Becker",
+   "year": "1973",
+   "medium": "Book",
+   "status": "reading"
+  },
+  {
+   "id": "demo-s-sisyphus",
+   "t": "source",
+   "v": 1,
+   "demo": true,
+   "created": 1798677780000,
+   "updated": 1798677780000,
+   "url": "",
+   "pages": "",
+   "page": "",
+   "takeaway": "",
+   "subjects": [
+    "philosophy"
+   ],
+   "title": "The Myth of Sisyphus",
+   "author": "Albert Camus",
+   "year": "1942",
+   "medium": "Essay",
+   "status": "want"
+  },
+  {
+   "id": "demo-s-will",
+   "t": "source",
+   "v": 1,
+   "demo": true,
+   "created": 1798677840000,
+   "updated": 1798677840000,
+   "url": "",
+   "pages": "",
+   "page": "",
+   "takeaway": "",
+   "subjects": [
+    "psychology"
+   ],
+   "title": "Will Therapy",
+   "author": "Otto Rank",
+   "year": "1936",
+   "medium": "Book",
+   "status": "want"
+  },
+  {
+   "id": "demo-s-sep",
+   "t": "source",
+   "v": 1,
+   "demo": true,
+   "created": 1798677900000,
+   "updated": 1798677900000,
+   "url": "https://plato.stanford.edu/entries/camus/",
+   "pages": "",
+   "page": "",
+   "takeaway": "",
+   "subjects": [
+    "philosophy"
+   ],
+   "title": "Albert Camus, Stanford Encyclopedia of Philosophy",
+   "author": "Ronald Aronson",
+   "year": "",
+   "medium": "Website",
+   "status": "reference"
+  },
+  {
+   "id": "demo-p1",
+   "t": "passage",
+   "v": 1,
+   "demo": true,
+   "created": 1798677960000,
+   "updated": 1798677960000,
+   "source": "demo-s-denial",
+   "kind": "note",
+   "page": "chapter 8",
+   "text": "A whole chapter is given to [[Otto Rank]] and Kierkegaard. Read it against Rank’s own account in *Will Therapy* to see what Becker adds.",
+   "note": "Demonstration annotation. No quotation is included: add exact words and page numbers from your own copy."
+  },
+  {
+   "id": "demo-p2",
+   "t": "passage",
+   "v": 1,
+   "demo": true,
+   "created": 1798678020000,
+   "updated": 1798678020000,
+   "source": "demo-s-sep",
+   "kind": "note",
+   "page": "introduction",
+   "text": "The article reads Camus as a philosopher even though he denied being one.",
+   "note": "Useful when asking who gets to decide what counts as philosophy."
+  },
+  {
+   "id": "demo-l-s-denial",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798678080000,
+   "updated": 1798678080000,
+   "from": "demo-s-denial",
+   "to": "demo-denial",
+   "rel": "related"
+  },
+  {
+   "id": "demo-l-s-sisyphus",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798678140000,
+   "updated": 1798678140000,
+   "from": "demo-s-sisyphus",
+   "to": "demo-absurd",
+   "rel": "discusses"
+  },
+  {
+   "id": "demo-l-s-will",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798678200000,
+   "updated": 1798678200000,
+   "from": "demo-s-will",
+   "to": "demo-fear-of-life",
+   "rel": "discusses"
+  },
+  {
+   "id": "demo-l-s-sep",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798678260000,
+   "updated": 1798678260000,
+   "from": "demo-s-sep",
+   "to": "demo-camus",
+   "rel": "discusses"
+  },
+  {
+   "id": "demo-c1",
+   "t": "card",
+   "v": 1,
+   "demo": true,
+   "created": 1798678320000,
+   "updated": 1798678320000,
+   "kind": "recall",
+   "front": "Which two fears does Otto Rank set against each other?",
+   "back": "The [[fear of life]] (separating, standing out) and the [[fear of death]] (losing that separateness, being absorbed).",
+   "on": [
+    "demo-rank",
+    "demo-fear-of-life"
+   ],
+   "srs": {
+    "ease": 2.5,
+    "ivl": 0,
+    "reps": 0,
+    "lapses": 0,
+    "due": 0
+   },
+   "attempts": []
+  },
+  {
+   "id": "demo-c2",
+   "t": "card",
+   "v": 1,
+   "demo": true,
+   "created": 1798678380000,
+   "updated": 1798678380000,
+   "kind": "explain",
+   "front": "Explain Becker’s idea of a hero system to someone who has never read him.",
+   "back": "A shared scheme of worth.\n\nIt lets a mortal person feel lasting significance.\n\nIt can be secular as easily as religious.",
+   "on": [
+    "demo-hero"
+   ],
+   "srs": {
+    "ease": 2.5,
+    "ivl": 0,
+    "reps": 0,
+    "lapses": 0,
+    "due": 0
+   },
+   "attempts": []
+  },
+  {
+   "id": "demo-c3",
+   "t": "card",
+   "v": 1,
+   "demo": true,
+   "created": 1798678440000,
+   "updated": 1798678440000,
+   "kind": "compare",
+   "front": "How do Freud and Becker differ on the fear of death, and what do they share?",
+   "back": "**Freud**: derived from other fears. **Becker**: basic, and the source of much else.\n\nShared: people hide their real motives from themselves.",
+   "on": [
+    "demo-death-anxiety",
+    "demo-freud",
+    "demo-denial"
+   ],
+   "srs": {
+    "ease": 2.5,
+    "ivl": 0,
+    "reps": 0,
+    "lapses": 0,
+    "due": 0
+   },
+   "attempts": []
+  },
+  {
+   "id": "demo-c4",
+   "t": "card",
+   "v": 1,
+   "demo": true,
+   "created": 1798678500000,
+   "updated": 1798678500000,
+   "kind": "apply",
+   "front": "Use the fear of life to make sense of someone who keeps postponing work they care about.",
+   "back": "A good answer names what would change if the work were finished, and says what evidence would tell this apart from tiredness or perfectionism.",
+   "on": [
+    "demo-fear-of-life"
+   ],
+   "srs": {
+    "ease": 2.5,
+    "ivl": 0,
+    "reps": 0,
+    "lapses": 0,
+    "due": 0
+   },
+   "attempts": []
+  },
+  {
+   "id": "demo-c5",
+   "t": "card",
+   "v": 1,
+   "demo": true,
+   "created": 1798678560000,
+   "updated": 1798678560000,
+   "kind": "critique",
+   "front": "What is the strongest objection to The Denial of Death, and does it succeed?",
+   "back": "One candidate: a motive that is present whether felt or not is hard to refute. Say what Becker could reply, then judge.",
+   "on": [
+    "demo-denial"
+   ],
+   "srs": {
+    "ease": 2.5,
+    "ivl": 0,
+    "reps": 0,
+    "lapses": 0,
+    "due": 0
+   },
+   "attempts": []
+  },
+  {
+   "id": "demo-arg1",
+   "t": "arg",
+   "v": 1,
+   "demo": true,
+   "created": 1798678620000,
+   "updated": 1798678620000,
+   "title": "Is the fear of death what drives us to seek significance?",
+   "subjects": [
+    "psychology",
+    "philosophy"
+   ],
+   "cards": [
+    {
+     "id": "a1",
+     "role": "conclusion",
+     "text": "The striving for lasting significance is largely a defence against the awareness of death.",
+     "x": 0,
+     "y": 0,
+     "ref": "demo-denial"
+    },
+    {
+     "id": "a2",
+     "role": "premise",
+     "text": "Human beings know that they will die, and that knowledge is hard to bear.",
+     "x": -524,
+     "y": 205,
+     "ref": "demo-death-anxiety"
+    },
+    {
+     "id": "a3",
+     "role": "premise",
+     "text": "Cultures offer roles that promise a kind of permanence.",
+     "x": -262,
+     "y": 205,
+     "ref": "demo-hero"
+    },
+    {
+     "id": "a4",
+     "role": "assumption",
+     "text": "When a pursuit would soothe a fear, the fear is part of why it is pursued.",
+     "x": 0,
+     "y": 205,
+     "ref": ""
+    },
+    {
+     "id": "a5",
+     "role": "objection",
+     "text": "Children seek recognition before they understand death.",
+     "x": 262,
+     "y": 205,
+     "ref": ""
+    },
+    {
+     "id": "a6",
+     "role": "alternative",
+     "text": "Seeking significance could come from the need for standing among other people, with no reference to death.",
+     "x": 524,
+     "y": 205,
+     "ref": ""
+    },
+    {
+     "id": "a7",
+     "role": "evidence",
+     "text": "Studies reported that reminders of death strengthen people’s defence of their worldview. Later replication has been mixed.",
+     "x": -524,
+     "y": 410,
+     "ref": "demo-tmt"
+    },
+    {
+     "id": "a8",
+     "role": "counter",
+     "text": "The early striving might begin as a fear of separation and only later attach itself to death, as Rank’s account would allow.",
+     "x": 262,
+     "y": 410,
+     "ref": "demo-rank"
+    }
+   ],
+   "edges": [
+    {
+     "id": "e0",
+     "from": "a2",
+     "to": "a1",
+     "rel": "supports"
+    },
+    {
+     "id": "e1",
+     "from": "a3",
+     "to": "a1",
+     "rel": "supports"
+    },
+    {
+     "id": "e2",
+     "from": "a4",
+     "to": "a1",
+     "rel": "underlies"
+    },
+    {
+     "id": "e3",
+     "from": "a5",
+     "to": "a1",
+     "rel": "opposes"
+    },
+    {
+     "id": "e4",
+     "from": "a6",
+     "to": "a1",
+     "rel": "rivals"
+    },
+    {
+     "id": "e5",
+     "from": "a7",
+     "to": "a2",
+     "rel": "supports"
+    },
+    {
+     "id": "e6",
+     "from": "a8",
+     "to": "a5",
+     "rel": "opposes"
+    }
+   ]
+  },
+  {
+   "id": "demo-l-arg1-denial",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798678680000,
+   "updated": 1798678680000,
+   "from": "demo-arg1",
+   "to": "demo-denial",
+   "rel": "discusses"
+  },
+  {
+   "id": "demo-l-arg1-rank",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798678740000,
+   "updated": 1798678740000,
+   "from": "demo-arg1",
+   "to": "demo-rank",
+   "rel": "discusses"
+  },
+  {
+   "id": "demo-j1",
+   "t": "journal",
+   "v": 1,
+   "demo": true,
+   "created": 1798678800000,
+   "updated": 1798678800000,
+   "kind": "theory",
+   "title": "Two fears or one?",
+   "text": "*Demonstration entry.* I first read Rank’s two fears as opposites. Now I think they are one problem seen from two sides: any self that becomes distinct has more to lose. The [[fear of life]] is the price of admission and the [[fear of death]] is the price of having paid it.",
+   "edited": 1798678800000
+  },
+  {
+   "id": "demo-v1",
+   "t": "version",
+   "v": 1,
+   "demo": true,
+   "created": 1798678860000,
+   "updated": 1798678860000,
+   "of": "demo-j1",
+   "at": 1798419600000,
+   "title": "Two fears or one?",
+   "text": "*Demonstration entry.* I read Rank’s two fears as opposites. Some people are afraid of living and others are afraid of dying.",
+   "note": "First version",
+   "data": {
+    "text": "*Demonstration entry.* I read Rank’s two fears as opposites. Some people are afraid of living and others are afraid of dying."
+   }
+  },
+  {
+   "id": "demo-j2",
+   "t": "journal",
+   "v": 1,
+   "demo": true,
+   "created": 1798678920000,
+   "updated": 1798678920000,
+   "kind": "question",
+   "title": "Can you see through a hero system and still live inside it?",
+   "text": "*Demonstration entry.* [[Albert Camus]] seems to say yes. [[Ernest Becker]] seems less sure. Where do they actually part ways?"
+  },
+  {
+   "id": "demo-l-j1-rank",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798678980000,
+   "updated": 1798678980000,
+   "from": "demo-j1",
+   "to": "demo-rank",
+   "rel": "related"
+  },
+  {
+   "id": "demo-l-j1-fear-of-life",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798679040000,
+   "updated": 1798679040000,
+   "from": "demo-j1",
+   "to": "demo-fear-of-life",
+   "rel": "related"
+  },
+  {
+   "id": "demo-l-j2-camus",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798679100000,
+   "updated": 1798679100000,
+   "from": "demo-j2",
+   "to": "demo-camus",
+   "rel": "related"
+  },
+  {
+   "id": "demo-l-j2-hero",
+   "t": "link",
+   "v": 1,
+   "demo": true,
+   "created": 1798679160000,
+   "updated": 1798679160000,
+   "from": "demo-j2",
+   "to": "demo-hero",
+   "rel": "related"
+  },
+  {
+   "id": "demo-i1",
+   "t": "inbox",
+   "v": 1,
+   "demo": true,
+   "created": 1798679220000,
+   "updated": 1798679220000,
+   "kind": "concept",
+   "text": "Kierkegaard"
+  },
+  {
+   "id": "demo-i2",
+   "t": "inbox",
+   "v": 1,
+   "demo": true,
+   "created": 1798679280000,
+   "updated": 1798679280000,
+   "kind": "question",
+   "text": "Is boredom a mild form of death anxiety, or its opposite?"
+  }
+ ]
+}
